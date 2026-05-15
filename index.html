@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <title>Contact</title>
+</head>
+<body>
+  <div class="container">
+    <h1 class="text-center text-uppercase text-primary">Gestion Contact</h1>
+    <div class="row">
+        <div class="col-md-4">
+            <div class="col-md-8">
+                <div class="card">
+                    <div class="card-header">Ajout contact</div>
+                    <div class="card-body">
+                        <form action="">
+                            <input type="hidden" id="indice" value="">
+                            <div class="form-group">    
+                                <label for="">Prenom</label>
+                                <input type="text" name="prenom" id="prenom" class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label for="">nom</label>
+                                <input type="text" name="nom" id="nom" class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label for="">telephone</label>
+                                <input type="text" name="telephone" id="tel" class="form-control">
+                            </div>
+                            <div class="mt-2">
+                                <button class="btn btn-success btn-sm " type="button" id="btn-add">Ajouter</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-8">
+            <div class="mb-2">
+                <input type="text" id="recherche" class="form-control" placeholder="rechercher un contact">
+            </div>
+            <table class="table table-bordered">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>prenom</th>
+                        <th>nom</th>
+                        <th>telephone</th>
+                        <th>action</th>
+                    </tr>
+                </thead>
+                <tbody id="list-contact">
+                </tbody>
+            </table>
+            <div id="pagination" class="d-flex justify-content-center">
+            </div>
+        </div>
+    </div>
+  </div>
+  <script src="script.js"></script>  
+</body>
+</html>
